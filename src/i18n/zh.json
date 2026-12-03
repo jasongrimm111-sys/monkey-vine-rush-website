@@ -117,11 +117,11 @@
   "p_title": "隐私政策 · Monkey Vine Rush",
   "p_desc": "Monkey Vine Rush 游戏隐私政策：无跟踪、不收集个人信息，只有在你选择观看时才会出现广告。",
   "p_eyebrow": "隐私政策",
-  "p_updated": "最后更新：2026 年 11 月 30 日",
+  "p_updated": "最后更新：2026 年 12 月 3 日",
   "trans_note": "这是我们隐私政策的译文。如与英文版本有出入，以英文版本为准。",
   "sum_h": "简而言之",
   "sum_1": "无跟踪、无聊天，游戏中无广告。",
-  "sum_2": "游戏不收集姓名、电子邮件地址、位置或任何其他个人信息。",
+  "sum_2": "游戏不收集姓名、电子邮件地址、位置或联系方式。好友邀请只使用游戏自己生成的一个随机数。",
   "sum_3": "购买金币是可选的，通过 Apple、Google 或 Microsoft 进行；未满 18 岁的玩家需要先由大人回答一个问题。",
   "sum_4": "如果你给我们发邮件，我们只会用你的信息来帮助你。有疑问？请发邮件至 <b>support@monkeyvinerush.com</b>。",
   "who_h": "关于我们",
@@ -137,7 +137,7 @@
   "fonts_h": "字体",
   "fonts": "<p>游戏的字体内置在游戏中，因此加载时不会连接任何字体服务或其他第三方。</p>",
   "children_h": "儿童",
-  "children": "<p>本游戏适合所有年龄，默认就会保护儿童隐私：没有账户、聊天或跟踪，不收集任何个人信息，唯一的广告是可选的、适合全家的视频，而且对儿童绝不个性化。我们不会在知情的情况下收集 13 岁以下（或当地法律规定年龄以下）儿童的个人信息。如果有儿童给我们发邮件，我们只会用来回复，并鼓励儿童在联系我们之前先问问家长。如果你是家长或监护人，认为孩子向我们发送了个人信息，请发邮件给我们，我们会将其删除。</p>",
+  "children": "<p>本游戏适合所有年龄，默认就会保护儿童隐私：没有账户、聊天或跟踪，不收集姓名或联系方式，唯一的广告是可选的、适合全家的视频，而且对儿童绝不个性化。我们不会在知情的情况下收集 13 岁以下（或当地法律规定年龄以下）儿童的个人信息。如果有儿童给我们发邮件，我们只会用来回复，并鼓励儿童在联系我们之前先问问家长。如果你是家长或监护人，认为孩子向我们发送了个人信息，请发邮件给我们，我们会将其删除。</p>",
   "choices_h": "你的选择",
   "choices": "<p>删除应用会清除保存在设备上的进度。如果你使用 iCloud，你的进度也会保存在你自己的 iCloud 账户中，方便在其他设备上继续，重新安装应用后进度也会恢复。你可以在设备的 iCloud 设置中为 Monkey Vine Rush 关闭此功能。我们不会在自己的服务器上保存你的进度副本。在线副本由 Apple 保存在你的 iCloud 账户和 Game Center 中，并由 Apple 管理。你可以在 <a href=\"https://privacy.apple.com/\">privacy.apple.com</a> 查看或删除你的 Apple 数据。</p><p><b>Android（Google Play）：</b>如果你手机的 Google 备份已开启，你的进度也会保存在你自己的备份中，换新手机或重新安装应用时就会回来。你可以在手机的备份设置中关闭。Google Play 游戏的排行榜由 Google 保存。你可以在 <a href=\"https://myaccount.google.com/\">myaccount.google.com</a> 查看或删除你的 Google 数据。</p><p><b>Windows（Microsoft Store）：</b>你的进度只会保存在你的电脑上。你可以在 <a href=\"https://account.microsoft.com/privacy\">account.microsoft.com/privacy</a> 查看或删除你的 Microsoft 数据。</p>",
   "translations_h": "翻译",
@@ -216,5 +216,7 @@
   "footer_follow": "关注我们",
   "badge_play_alt": "在 Google Play 上获取",
   "tiktok_h": "Monkey Vine Rush 与 TikTok",
-  "tiktok": "<p>我们的 TikTok 开发者应用同样名为 Monkey Vine Rush，仅用于把我们自己的游戏视频发布到我们自己的官方 TikTok 账号（@monkey.vine.rush）。它通过 TikTok 的 Login Kit 登录这一个账号，只读取其基本资料（ID、显示名称和头像），并通过 TikTok 的 Content Posting API 上传和发布我们的视频及其文案。玩家和其他人无法登录该应用，它也不会读取、存储或分享其他 TikTok 用户及其内容的信息。我们账号的访问密钥经过加密保存，从不分享，我们也可以随时在 TikTok 的设置中撤销该应用的访问权限。TikTok 自身如何处理数据，请参阅 <a href=\"https://www.tiktok.com/legal/page/global/privacy-policy/en\">TikTok 隐私政策</a>。</p>"
+  "tiktok": "<p>我们的 TikTok 开发者应用同样名为 Monkey Vine Rush，仅用于把我们自己的游戏视频发布到我们自己的官方 TikTok 账号（@monkey.vine.rush）。它通过 TikTok 的 Login Kit 登录这一个账号，只读取其基本资料（ID、显示名称和头像），并通过 TikTok 的 Content Posting API 上传和发布我们的视频及其文案。玩家和其他人无法登录该应用，它也不会读取、存储或分享其他 TikTok 用户及其内容的信息。我们账号的访问密钥经过加密保存，从不分享，我们也可以随时在 TikTok 的设置中撤销该应用的访问权限。TikTok 自身如何处理数据，请参阅 <a href=\"https://www.tiktok.com/legal/page/global/privacy-policy/en\">TikTok 隐私政策</a>。</p>",
+  "invites_h": "邀请好友",
+  "invites": "<p>在应用商店版本中，你可以用自己的链接邀请好友。只有在你打开“邀请好友”或使用好友的邀请码时，游戏才会连接我们的邀请服务器。服务器会保存游戏自己生成的一个随机数（它与你的姓名、设备或任何账户都没有关联）、你的邀请码、你在 iPhone 还是 Android 上玩、你加入时使用的邀请码，以及用你的邀请码加入的玩家何时通过了 10 个关卡，以便你们双方都能获得金币。</p><p>为防止邀请码被滥用，服务器还会保存你的网络地址的加密形式，最多 2 天。不会发送关于你或你的游戏的任何其他信息。服务器运行在 Cloudflare 上，由它为我们保存这些记录。我们保存这些记录，是因为我们在运营好友邀请方面有正当利益。收到你链接的人可以看到你的邀请码。如果你希望删除你的邀请记录，请给我们发邮件。</p>"
 }
