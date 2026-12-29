@@ -43,6 +43,7 @@ const SCRIPT_FONTS = {
 };
 const EN = JSON.parse(fs.readFileSync(path.join(__dirname, 'i18n', 'en.json'), 'utf8'));
 const base = l => l === 'en' ? '/' : `/${l}/`;
+const G2 = JSON.parse(fs.readFileSync(path.join(__dirname, 'game2.json'), 'utf8'));   // Monkey Vine Rush 2: which stores it is out in
 let missing = 0;
 
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;   // e.g. ONLY=en to build one language while working
@@ -57,6 +58,7 @@ for (const lang of Object.keys(LANGS)){
     const pageName = tpl.replace('.html', '');
     const url = l => SITE + base(l) + rel;
     const parts = {
+      g2tag: t(G2.apple || G2.android ? 'g2_new' : 'g2_soon'),
       htmlLang: HTML_LANG[lang] || lang, base:base(lang), canonical:url(lang),
       num_1200: new Intl.NumberFormat(HTML_LANG[lang] || lang).format(1200),
       hreflang: Object.keys(LANGS).map(l => `<link rel="alternate" hreflang="${HTML_LANG[l] || l}" href="${url(l)}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${url('en')}">`,
@@ -94,6 +96,7 @@ for (const lang of Object.keys(LANGS)){
       <a href="${base(lang)}privacy/"${pageName === 'privacy' ? ' aria-current="page"' : ''}>${t('footer_privacy')}</a>
       <a href="${base(lang)}cookies/"${pageName === 'cookies' ? ' aria-current="page"' : ''}>${t('footer_cookies')}</a>
       <a href="/terms/"${pageName === 'terms' ? ' aria-current="page"' : ''}>${t('footer_terms')}</a>
+      <a href="/2/?more">Monkey Vine Rush 2</a>
       <button type="button" class="cklink" id="ckOpen">${t('ck_settings')}</button>
       <a href="https://apps.apple.com/app/id6825472830">App Store</a>
       <a href="https://play.google.com/store/apps/details?id=com.grimmittgames.vinerush">Google Play</a>
@@ -123,8 +126,10 @@ document.getElementById('copyEmail').addEventListener('click', e => {
     fs.mkdirSync(path.dirname(out), { recursive:true }); fs.writeFileSync(out, html);
   }
 }
+// monkeyvinerush.com/2: Monkey Vine Rush 2's own page and download link (all languages in one page)
+fs.writeFileSync(path.join(ROOT, '2', 'index.html'), fs.readFileSync(path.join(__dirname, 'get2.html'), 'utf8').replace(/\{\{(\w+)\}\}/g, (m, k) => { if (!(k in G2)) throw new Error('get2 ' + k); return String(G2[k]); }));
 // a sitemap so search engines find every language
-const urls = Object.keys(LANGS).flatMap(l => PAGES.filter(([tpl]) => l === 'en' || !EN_ONLY.has(tpl)).map(([, rel]) => SITE + base(l) + rel));
+const urls = Object.keys(LANGS).flatMap(l => PAGES.filter(([tpl]) => l === 'en' || !EN_ONLY.has(tpl)).map(([, rel]) => SITE + base(l) + rel)).concat(SITE + '/2/');
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`built ${ONLY ? ONLY.length : Object.keys(LANGS).length} languages × ${PAGES.length} pages${missing ? `, ${missing} strings fell back to English` : ''}`);

@@ -117,7 +117,7 @@
   "p_title": "Política de privacidad · Monkey Vine Rush",
   "p_desc": "Política de privacidad del juego Monkey Vine Rush: sin seguimiento, sin recoger información personal y con anuncios solo cuando eliges ver uno.",
   "p_eyebrow": "Política de privacidad",
-  "p_updated": "Última actualización: 3 de diciembre de 2026",
+  "p_updated": "Última actualización: 29 de diciembre de 2026",
   "trans_note": "Esta es una traducción de nuestra política de privacidad. Si difiere de la versión en inglés, prevalece la versión en inglés.",
   "sum_h": "En resumen",
   "sum_1": "Sin seguimiento, sin chat y sin anuncios mientras juegas.",
@@ -218,5 +218,11 @@
   "tiktok_h": "Monkey Vine Rush en TikTok",
   "tiktok": "<p>Usamos nuestra app de desarrollador de TikTok, también llamada Monkey Vine Rush, solo para publicar nuestros propios vídeos del juego en nuestra cuenta oficial de TikTok (@monkey.vine.rush). Usa Login Kit de TikTok para iniciar sesión en esa única cuenta, leyendo solo su perfil básico (su ID, nombre visible y foto), y la Content Posting API de TikTok para subir y publicar nuestros vídeos con sus textos. Ni los jugadores ni otras personas pueden iniciar sesión en ella, y no lee, guarda ni comparte información sobre otros usuarios de TikTok ni su contenido. Las claves de acceso de nuestra cuenta se guardan cifradas y nunca se comparten, y podemos retirar el acceso de la app en cualquier momento en los ajustes de TikTok. Cómo trata TikTok los datos se explica en la <a href=\"https://www.tiktok.com/legal/page/global/privacy-policy/en\">Política de privacidad de TikTok</a>.</p>",
   "invites_h": "Invitar a amigos",
-  "invites": "<p>En las versiones de las tiendas de apps, puedes invitar a amigos con tu propio enlace. El juego solo contacta con nuestro servidor de invitaciones cuando abres Invita a amigos o usas el código de un amigo. El servidor guarda un número aleatorio que crea el propio juego (no está vinculado a tu nombre, a tu dispositivo ni a ninguna cuenta), tu código de invitación, si juegas en iPhone o en Android, el código con el que te uniste y cuándo un jugador que se unió con tu código ha completado el nivel 1, para que los dos recibáis vuestras monedas.</p><p>Para evitar el mal uso de los códigos, también guarda una forma cifrada de tu dirección de internet durante un máximo de 2 días. No se envía nada más sobre ti ni sobre tu partida. El servidor funciona en Cloudflare, que guarda estos datos por nosotros. Los guardamos porque tenemos un interés legítimo en gestionar las invitaciones de amigos. Las personas a las que envíes tu enlace pueden ver tu código de invitación. Escríbenos si quieres que borremos tus datos de invitación.</p>"
+  "invites": "<p>En las versiones de las tiendas de apps, puedes invitar a amigos con tu propio enlace. El juego solo contacta con nuestro servidor de invitaciones cuando abres Invita a amigos o usas el código de un amigo. El servidor guarda un número aleatorio que crea el propio juego (no está vinculado a tu nombre, a tu dispositivo ni a ninguna cuenta), tu código de invitación, si juegas en iPhone o en Android, el código con el que te uniste y cuándo un jugador que se unió con tu código ha completado el nivel 1, para que los dos recibáis vuestras monedas.</p><p>Para evitar el mal uso de los códigos, también guarda una forma cifrada de tu dirección de internet durante un máximo de 2 días. No se envía nada más sobre ti ni sobre tu partida. El servidor funciona en Cloudflare, que guarda estos datos por nosotros. Los guardamos porque tenemos un interés legítimo en gestionar las invitaciones de amigos. Las personas a las que envíes tu enlace pueden ver tu código de invitación. Escríbenos si quieres que borremos tus datos de invitación.</p>",
+  "g2_soon": "Próximamente",
+  "g2_new": "Juego nuevo",
+  "g2_btn": "Ver el juego nuevo",
+  "g2_h": "¡Ahora en 3D!",
+  "g2_p": "Corre, deslízate y balancéate por 24 mundos: coge plátanos, esquiva obstáculos, encuentra lo que no encaja en los niveles de pistas y vence a los jefes.",
+  "both_games": "Esta página se aplica a nuestros dos juegos: Monkey Vine Rush y Monkey Vine Rush 2. «El juego» se refiere a cualquiera de los dos."
 }

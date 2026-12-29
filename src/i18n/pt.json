@@ -117,7 +117,7 @@
   "p_title": "Política de Privacidade · Monkey Vine Rush",
   "p_desc": "Política de privacidade do jogo Monkey Vine Rush: sem rastreamento, sem coleta de informações pessoais e anúncios só quando você escolhe assistir a um.",
   "p_eyebrow": "Política de privacidade",
-  "p_updated": "Última atualização: 3 de dezembro de 2026",
+  "p_updated": "Última atualização: 29 de dezembro de 2026",
   "trans_note": "Esta é uma tradução da nossa política de privacidade. Se houver diferença em relação à versão em inglês, vale a versão em inglês.",
   "sum_h": "Resumindo",
   "sum_1": "Sem rastreamento, sem chat, sem anúncios durante o jogo.",
@@ -218,5 +218,11 @@
   "tiktok_h": "Monkey Vine Rush no TikTok",
   "tiktok": "<p>Usamos nosso app de desenvolvedor do TikTok, também chamado Monkey Vine Rush, apenas para publicar nossos próprios vídeos do jogo na nossa conta oficial do TikTok (@monkey.vine.rush). Ele usa o Login Kit do TikTok para entrar nessa única conta, lendo apenas o perfil básico (ID, nome de exibição e foto), e a Content Posting API do TikTok para enviar e publicar nossos vídeos com suas legendas. Jogadores e outras pessoas não podem entrar nele, e ele não lê, guarda nem compartilha informações sobre outros usuários do TikTok ou seu conteúdo. As chaves de acesso da nossa conta ficam criptografadas e nunca são compartilhadas, e podemos remover o acesso do app a qualquer momento nas configurações do TikTok. O tratamento de dados pelo próprio TikTok está descrito na <a href=\"https://www.tiktok.com/legal/page/global/privacy-policy/en\">Política de Privacidade do TikTok</a>.</p>",
   "invites_h": "Convidar amigos",
-  "invites": "<p>Nas versões das lojas de apps, você pode convidar amigos com o seu próprio link. O jogo só se conecta ao nosso servidor de convites quando você abre Convide amigos ou usa o código de um amigo. O servidor guarda um número aleatório criado pelo próprio jogo (ele não está ligado ao seu nome, ao seu aparelho nem a nenhuma conta), o seu código de convite, se você joga no iPhone ou no Android, o código com que você entrou e quando um jogador que entrou com o seu código concluiu o nível 1, para que vocês dois ganhem suas moedas.</p><p>Para evitar o mau uso dos códigos, ele também guarda uma forma embaralhada do seu endereço de internet por até 2 dias. Nada mais sobre você ou o seu jogo é enviado. O servidor roda na Cloudflare, que guarda esses registros para nós. Nós os guardamos porque temos um interesse legítimo em oferecer convites para amigos. As pessoas para quem você manda seu link podem ver seu código de convite. Mande um e-mail se quiser que seus registros de convite sejam apagados.</p>"
+  "invites": "<p>Nas versões das lojas de apps, você pode convidar amigos com o seu próprio link. O jogo só se conecta ao nosso servidor de convites quando você abre Convide amigos ou usa o código de um amigo. O servidor guarda um número aleatório criado pelo próprio jogo (ele não está ligado ao seu nome, ao seu aparelho nem a nenhuma conta), o seu código de convite, se você joga no iPhone ou no Android, o código com que você entrou e quando um jogador que entrou com o seu código concluiu o nível 1, para que vocês dois ganhem suas moedas.</p><p>Para evitar o mau uso dos códigos, ele também guarda uma forma embaralhada do seu endereço de internet por até 2 dias. Nada mais sobre você ou o seu jogo é enviado. O servidor roda na Cloudflare, que guarda esses registros para nós. Nós os guardamos porque temos um interesse legítimo em oferecer convites para amigos. As pessoas para quem você manda seu link podem ver seu código de convite. Mande um e-mail se quiser que seus registros de convite sejam apagados.</p>",
+  "g2_soon": "Em breve",
+  "g2_new": "Jogo novo",
+  "g2_btn": "Ver o jogo novo",
+  "g2_h": "Agora em 3D!",
+  "g2_p": "Corra, deslize e balance por 24 mundos: pegue bananas, desvie dos obstáculos, ache o que não combina nas fases de pistas e vença os chefes.",
+  "both_games": "Esta página vale para os nossos dois jogos: Monkey Vine Rush e Monkey Vine Rush 2. “O jogo” significa qualquer um deles."
 }

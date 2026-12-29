@@ -117,7 +117,7 @@
   "p_title": "Polityka prywatności · Monkey Vine Rush",
   "p_desc": "Polityka prywatności gry Monkey Vine Rush: bez śledzenia, bez zbierania danych osobowych, a reklamy tylko wtedy, gdy sam zdecydujesz się je obejrzeć.",
   "p_eyebrow": "Polityka prywatności",
-  "p_updated": "Ostatnia aktualizacja: 3 grudnia 2026",
+  "p_updated": "Ostatnia aktualizacja: 29 grudnia 2026",
   "trans_note": "To jest tłumaczenie naszej polityki prywatności. W razie różnic z wersją angielską obowiązuje wersja angielska.",
   "sum_h": "W skrócie",
   "sum_1": "Bez śledzenia, bez czatu, bez reklam podczas gry.",
@@ -218,5 +218,11 @@
   "tiktok_h": "Monkey Vine Rush na TikToku",
   "tiktok": "<p>Naszej aplikacji dewelopera TikToka, też o nazwie Monkey Vine Rush, używamy tylko do publikowania naszych własnych filmów z gry na naszym oficjalnym koncie TikTok (@monkey.vine.rush). Loguje się ona przez Login Kit TikToka do tego jednego konta, odczytując tylko jego podstawowy profil (identyfikator, nazwę wyświetlaną i zdjęcie), a przez Content Posting API TikToka przesyła i publikuje nasze filmy z opisami. Gracze i inne osoby nie mogą się do niej logować, a ona nie odczytuje, nie przechowuje ani nie udostępnia informacji o innych użytkownikach TikToka ani ich treściach. Klucze dostępu do naszego konta są szyfrowane i nigdy nieudostępniane, a dostęp aplikacji możemy w każdej chwili cofnąć w ustawieniach TikToka. To, jak TikTok sam przetwarza dane, opisuje <a href=\"https://www.tiktok.com/legal/page/global/privacy-policy/en\">Polityka prywatności TikToka</a>.</p>",
   "invites_h": "Zapraszanie znajomych",
-  "invites": "<p>W wersjach ze sklepów z aplikacjami możesz zapraszać znajomych własnym linkiem. Gra łączy się z naszym serwerem zaproszeń tylko wtedy, gdy otworzysz Zaproś znajomych albo użyjesz kodu znajomego. Serwer przechowuje losową liczbę tworzoną przez samą grę (nie jest powiązana z twoim imieniem, urządzeniem ani żadnym kontem), twój kod zaproszenia, informację, czy grasz na iPhonie, czy na Androidzie, kod, z którym dołączyłeś, oraz moment, w którym gracz, który dołączył z twoim kodem, ukończył poziom 1, żebyście obaj dostali monety.</p><p>Aby zapobiec nadużyciom kodów, przechowuje też przez maksymalnie 2 dni zaszyfrowaną postać twojego adresu internetowego. Nic więcej o tobie ani twojej grze nie jest wysyłane. Serwer działa w Cloudflare, który przechowuje te dane w naszym imieniu. Przechowujemy je, ponieważ mamy prawnie uzasadniony interes w prowadzeniu zaproszeń znajomych. Osoby, którym wyślesz link, widzą twój kod zaproszenia. Napisz do nas, jeśli chcesz, żebyśmy usunęli twoje dane zaproszeń.</p>"
+  "invites": "<p>W wersjach ze sklepów z aplikacjami możesz zapraszać znajomych własnym linkiem. Gra łączy się z naszym serwerem zaproszeń tylko wtedy, gdy otworzysz Zaproś znajomych albo użyjesz kodu znajomego. Serwer przechowuje losową liczbę tworzoną przez samą grę (nie jest powiązana z twoim imieniem, urządzeniem ani żadnym kontem), twój kod zaproszenia, informację, czy grasz na iPhonie, czy na Androidzie, kod, z którym dołączyłeś, oraz moment, w którym gracz, który dołączył z twoim kodem, ukończył poziom 1, żebyście obaj dostali monety.</p><p>Aby zapobiec nadużyciom kodów, przechowuje też przez maksymalnie 2 dni zaszyfrowaną postać twojego adresu internetowego. Nic więcej o tobie ani twojej grze nie jest wysyłane. Serwer działa w Cloudflare, który przechowuje te dane w naszym imieniu. Przechowujemy je, ponieważ mamy prawnie uzasadniony interes w prowadzeniu zaproszeń znajomych. Osoby, którym wyślesz link, widzą twój kod zaproszenia. Napisz do nas, jeśli chcesz, żebyśmy usunęli twoje dane zaproszeń.</p>",
+  "g2_soon": "Już wkrótce",
+  "g2_new": "Nowa gra",
+  "g2_btn": "Zobacz nową grę",
+  "g2_h": "Teraz w 3D!",
+  "g2_p": "Biegaj, ślizgaj się i huśtaj przez 24 światy: łap banany, omijaj przeszkody, znajdź to, co nie pasuje na poziomach z zagadką, i pokonaj bossów.",
+  "both_games": "Ta strona dotyczy obu naszych gier: Monkey Vine Rush i Monkey Vine Rush 2. „Gra” oznacza każdą z nich."
 }

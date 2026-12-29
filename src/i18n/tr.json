@@ -117,7 +117,7 @@
   "p_title": "Gizlilik Politikası · Monkey Vine Rush",
   "p_desc": "Monkey Vine Rush oyunu gizlilik politikası: izleme yok, kişisel bilgi toplanmaz ve reklam yalnızca izlemeyi seçtiğinde.",
   "p_eyebrow": "Gizlilik politikası",
-  "p_updated": "Son güncelleme: 3 Aralık 2026",
+  "p_updated": "Son güncelleme: 29 Aralık 2026",
   "trans_note": "Bu, gizlilik politikamızın bir çevirisidir. İngilizce sürümden farklıysa İngilizce sürüm geçerlidir.",
   "sum_h": "Kısaca",
   "sum_1": "İzleme yok, sohbet yok, oyun sırasında reklam yok.",
@@ -218,5 +218,11 @@
   "tiktok_h": "TikTok'ta Monkey Vine Rush",
   "tiktok": "<p>Yine Monkey Vine Rush adını taşıyan TikTok geliştirici uygulamamızı yalnızca kendi oyun videolarımızı kendi resmi TikTok hesabımızda (@monkey.vine.rush) paylaşmak için kullanırız. TikTok'un Login Kit'i ile yalnızca bu tek hesaba giriş yapar ve sadece temel profilini (kimliği, görünen adı ve fotoğrafı) okur; TikTok'un Content Posting API'si ile videolarımızı açıklamalarıyla birlikte yükler ve yayınlar. Oyuncular ve başkaları uygulamaya giriş yapamaz; uygulama diğer TikTok kullanıcıları veya içerikleri hakkında bilgi okumaz, saklamaz ya da paylaşmaz. Hesabımızın erişim anahtarları şifreli tutulur ve asla paylaşılmaz; uygulamanın erişimini istediğimiz zaman TikTok ayarlarından kaldırabiliriz. TikTok'un verileri nasıl işlediği <a href=\"https://www.tiktok.com/legal/page/global/privacy-policy/en\">TikTok Gizlilik Politikası</a>'nda açıklanır.</p>",
   "invites_h": "Arkadaş davet etme",
-  "invites": "<p>Uygulama mağazası sürümlerinde arkadaşlarını kendi bağlantınla davet edebilirsin. Oyun, davet sunucumuza yalnızca Arkadaşlarını davet et ekranını açtığında ya da bir arkadaşının kodunu kullandığında bağlanır. Sunucu, oyunun kendisinin oluşturduğu rastgele bir sayıyı (adına, cihazına veya herhangi bir hesaba bağlı değildir), davet kodunu, iPhone'da mı yoksa Android'de mi oynadığını, katıldığın kodu ve senin kodunla katılan bir oyuncunun Seviye 1'i ne zaman bitirdiğini saklar; böylece ikiniz de jetonlarınızı alırsınız.</p><p>Kodların kötüye kullanılmasını önlemek için internet adresinin şifrelenmiş bir biçimini de en fazla 2 gün saklar. Seninle veya oyununla ilgili başka hiçbir şey gönderilmez. Sunucu Cloudflare üzerinde çalışır ve bu kayıtları bizim adımıza saklar. Bunları arkadaş davetlerini yürütmekte meşru bir menfaatimiz olduğu için saklarız. Bağlantını gönderdiğin kişiler davet kodunu görebilir. Davet kayıtlarının silinmesini istersen bize e-posta gönder.</p>"
+  "invites": "<p>Uygulama mağazası sürümlerinde arkadaşlarını kendi bağlantınla davet edebilirsin. Oyun, davet sunucumuza yalnızca Arkadaşlarını davet et ekranını açtığında ya da bir arkadaşının kodunu kullandığında bağlanır. Sunucu, oyunun kendisinin oluşturduğu rastgele bir sayıyı (adına, cihazına veya herhangi bir hesaba bağlı değildir), davet kodunu, iPhone'da mı yoksa Android'de mi oynadığını, katıldığın kodu ve senin kodunla katılan bir oyuncunun Seviye 1'i ne zaman bitirdiğini saklar; böylece ikiniz de jetonlarınızı alırsınız.</p><p>Kodların kötüye kullanılmasını önlemek için internet adresinin şifrelenmiş bir biçimini de en fazla 2 gün saklar. Seninle veya oyununla ilgili başka hiçbir şey gönderilmez. Sunucu Cloudflare üzerinde çalışır ve bu kayıtları bizim adımıza saklar. Bunları arkadaş davetlerini yürütmekte meşru bir menfaatimiz olduğu için saklarız. Bağlantını gönderdiğin kişiler davet kodunu görebilir. Davet kayıtlarının silinmesini istersen bize e-posta gönder.</p>",
+  "g2_soon": "Çok yakında",
+  "g2_new": "Yeni oyun",
+  "g2_btn": "Yeni oyunu gör",
+  "g2_h": "Artık 3D!",
+  "g2_p": "24 dünyada koş, kay ve sallan: muzları topla, engellerden kaç, ipucu seviyelerinde uymayanı bul ve patronları yen.",
+  "both_games": "Bu sayfa iki oyunumuzu da kapsar: Monkey Vine Rush ve Monkey Vine Rush 2. “Oyun” ikisinden herhangi biri demektir."
 }

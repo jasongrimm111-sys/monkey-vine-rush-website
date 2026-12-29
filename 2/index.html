@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Monkey Vine Rush 2</title>
+<meta name="description" content="Monkey Vine Rush 2 for iPhone, iPad and Android. Run, slide and swing through 24 worlds and 1,200 levels.">
+<meta name="theme-color" content="#0b2a1c">
+<link rel="canonical" href="https://monkeyvinerush.com/2/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Monkey Vine Rush 2 · Now in 3D!">
+<meta property="og:description" content="Run, slide and swing through 24 worlds and 1,200 levels. No intrusive ads, plays offline, fun for all ages.">
+<meta property="og:image" content="https://monkeyvinerush.com/2/img/og.jpg">
+<meta property="og:url" content="https://monkeyvinerush.com/2/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/2/img/favicon.png">
+<link rel="apple-touch-icon" href="/2/img/apple-touch-icon.png">
+<script>
+/* The one link for Monkey Vine Rush 2: monkeyvinerush.com/2/   Made by src/build.js from src/get2.html: the two switches are in src/game2.json.
+   Two switches (user, 2026-11-11): set each to true the day the game is public in that store. Either can go first.
+     iPhone / iPad  -> App Store when APPLE_LIVE, otherwise "coming soon to the App Store"
+     Android        -> Google Play when ANDROID_LIVE, otherwise "coming soon to Google Play"
+     anything else  -> each store's badge if it's live (or a "coming soon" label), and a QR code once a store is live
+   Add ?src=tiktok (or instagram, youtube...) to a post's link to see in the stores which post brought the install. */
+(() => {
+  const APPLE_LIVE = false;      // set to true the day the app is public on the App Store
+  const ANDROID_LIVE = false;    // set to true the day the app is public on Google Play
+  // Campaign tags (user, 2026-11-09): ?src=<platform> and, for ads, &c=<ad id>. They're handed to the stores so App Store
+  // Connect (Acquisition → Campaigns) and Play Console (UTM campaigns) can count the downloads each post or ad brought.
+  // PT is the App Store Connect provider token (the pt= in a campaign link made there); without it Apple ignores ct.
+  const PT = '';
+  const q = new URLSearchParams(location.search), clean = v => String(v || '').replace(/[^\w-]/g, '').slice(0, 40);
+  const src = clean(q.get('src')) || 'site', camp = clean(q.get('c'));
+  const ct = camp || (src !== 'site' ? src : '');
+  const IOS = 'https://apps.apple.com/app/id6849065839' + (PT && ct ? '?pt=' + PT + '&ct=' + ct + '&mt=8' : '');
+  // Friend invites (2026-12-03): ?i=<code> is a player's invite link from the game. Google Play hands the code to the app
+  // on its first launch (install referrer), so Android goes straight to the store; iPhone has no such route, so iPhone
+  // visitors copy the code here and enter it in the game's Coin Shop.
+  const inv = (/^[A-HJ-NP-Z2-9]{6}$/.test(String(q.get('i') || '').toUpperCase()) ? String(q.get('i')).toUpperCase() : '');
+  const PLAY = 'https://play.google.com/store/apps/details?id=com.grimmittgames.vinerush2&referrer=' + encodeURIComponent(inv ? 'utm_source=invite&utm_medium=friend&mvr_invite=' + inv
+    : 'utm_source=' + src + '&utm_medium=' + (camp ? 'paid' : 'social') + (camp ? '&utm_campaign=' + camp : ''));
+  const ua = navigator.userAgent || '';
+  // iPadOS asks for the desktop site and calls itself a Mac, but a Mac has no touch screen
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const android = /Android/i.test(ua);
+  // which panel: straight to a live store, its own "coming soon", or the computer view
+  const kind = ios ? (APPLE_LIVE ? 'ios' : 'soon-ios') : android ? (ANDROID_LIVE ? 'android' : 'soon-android') : 'other';
+  window.MVR_GET = { kind, IOS, PLAY, APPLE_LIVE, ANDROID_LIVE, inv };
+  const d = document.documentElement.dataset;
+  d.kind = kind; if (inv) d.inv = '1'; d.apple = APPLE_LIVE ? 'live' : 'soon'; d.android = ANDROID_LIVE ? 'live' : 'soon';
+  const stay = q.has('more');   // monkeyvinerush.com/2/?more: look at the page on a phone, even once the game is out
+  if (kind === 'ios' && !inv && !stay) location.replace(IOS);
+  else if (kind === 'android' && !stay) location.replace(PLAY);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+:root{--banana:#ffd23f;--leaf-950:#06170f;--leaf-900:#0b2a1c;--leaf-800:#123b28;--ink:#eaf7ee;--muted:#b6d3c0}
+*{box-sizing:border-box}
+html{background:#06170f}html,body{margin:0;min-height:100%}
+body{background:radial-gradient(900px 420px at 50% 0%,rgba(255,214,120,.24),transparent 65%),linear-gradient(180deg,#0f8f8a 0%,#1b6b48 55%,var(--leaf-950) 100%) fixed;
+  color:var(--ink);font-family:'Fredoka',system-ui,sans-serif;font-size:18px;line-height:1.5;display:flex;align-items:center;justify-content:center;
+  padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom))}
+main{width:min(560px,100%);text-align:center;background:rgba(6,23,15,.82);border:1.5px solid rgba(255,210,63,.45);border-radius:28px;padding:32px 24px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.icon{width:104px;height:104px;border-radius:24px;box-shadow:0 10px 26px rgba(0,0,0,.4)}
+h1{font-family:'Lilita One','Fredoka',sans-serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.5rem);line-height:1.1;margin:14px 0 6px;color:#fff}
+h1 b{font-weight:400;color:var(--banana)}
+p{margin:8px 0;color:var(--muted)}
+.lead{color:var(--ink);font-size:1.15rem;font-weight:600}
+.pill{display:inline-block;margin:6px 0 4px;padding:6px 16px;border-radius:999px;background:var(--banana);color:#3a2210;font-weight:700;font-size:.95rem;letter-spacing:.02em}
+.badges{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;margin:20px 0 6px}
+.badges img{display:block;height:58px;width:auto}
+.soon{display:inline-flex;align-items:center;gap:10px;height:58px;text-decoration:none;cursor:default;padding:0 20px;border-radius:12px;border:1.5px solid rgba(255,255,255,.35);color:var(--ink);font-weight:600;font-size:1rem;background:rgba(255,255,255,.06)}
+.soon svg{width:26px;height:26px;flex:none;fill:currentColor}
+.btn{display:inline-block;margin-top:14px;font-weight:700;font-size:1.05rem;background:var(--banana);color:#3a2210;text-decoration:none;border-radius:999px;padding:12px 26px;box-shadow:0 4px 0 #c48a12}
+.qr{margin:22px auto 4px;width:190px;height:190px;background:#fff;border-radius:16px;padding:10px}
+.qr svg{display:block;width:100%;height:100%}
+.more{display:inline-block;margin-top:18px;color:var(--banana);font-weight:600}
+.howto{margin:18px 0 4px}.howto-h{color:var(--ink);font-weight:700;margin:0 0 10px}
+.howto ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.howto li{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:.85rem;line-height:1.3;color:var(--ink)}
+.howto img{display:block;width:100%;height:auto;border-radius:14px;border:1.5px solid rgba(255,210,63,.45);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+/* panels by visitor (data-kind) and by which stores are live (data-apple / data-android) */
+[data-show],[data-if]{display:none}
+html[data-kind="ios"] [data-show~="ios"],html[data-kind="android"] [data-show~="android"],html[data-kind="soon-ios"] [data-show~="soon-ios"],
+html[data-kind="soon-android"] [data-show~="soon-android"],html[data-kind="other"] [data-show~="other"]{display:block}
+html[data-inv] [data-show~="ios"] .noinv{display:none}html:not([data-inv]) .inv{display:none}
+.invbox{margin:16px auto 4px;padding:14px 18px;border-radius:18px;background:rgba(6,23,15,.45);border:2px dashed rgba(255,210,63,.6);max-width:340px}
+.invbox small{display:block;color:var(--muted);font-size:.9rem}.invbox b{display:block;font-family:'Lilita One',system-ui,sans-serif;font-size:2.2rem;letter-spacing:.14em;color:var(--banana)}
+.invfree{margin:14px auto 0;font-family:'Lilita One',system-ui,sans-serif;font-size:1.45rem;line-height:1.2;color:var(--banana)}
+.invnote{font-size:.95rem;color:var(--muted);max-width:420px;margin:10px auto 0}
+html[data-kind="other"] .badges[data-show~="other"],html[data-kind^="soon"] .badges[data-show~="soon"]{display:flex}
+html[data-apple="live"][data-android="live"] [data-if~="both-live"],html[data-apple="live"][data-android="soon"] [data-if~="apple-only"],
+html[data-apple="soon"][data-android="live"] [data-if~="android-only"],html[data-apple="soon"][data-android="soon"] [data-if~="none-live"]{display:block}
+html[data-apple="live"] .badges [data-store="apple-live"],html[data-apple="soon"] .badges [data-store="apple-soon"],
+html[data-android="live"] .badges [data-store="android-live"],html[data-android="soon"] .badges [data-store="android-soon"]{display:inline-flex}
+.badges [data-store]{display:none}
+@media (max-width:420px){main{padding:26px 18px}.badges img,.soon{height:52px}}
+body{flex-direction:column;gap:28px}.show{width:min(1000px,100%);text-align:center}.show .ban{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.show h2{font-family:'Lilita One','Fredoka',sans-serif;font-weight:400;font-size:clamp(1.7rem,5vw,2.4rem);color:var(--banana);margin:26px 0 6px}.show p{color:var(--ink);max-width:640px;margin:0 auto 20px}
+.worlds{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.worlds img{display:block;width:100%;height:auto;border-radius:14px;border:1.5px solid rgba(255,210,63,.35)}
+@media (max-width:700px){.worlds{grid-template-columns:repeat(2,1fr);gap:9px}}
+</style>
+<script>(()=>{const ID='G-2M1YFDZQH2',K='mvr-consent';window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;
+/* Google Analytics, the same property as monkeyvinerush.com, only after the visitor accepts (this subdomain keeps its own choice) */
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+let c=null;try{c=localStorage.getItem(K);}catch(e){}
+const load=()=>{if(window.__mvrGA)return;window.__mvrGA=1;gtag('consent','update',{analytics_storage:'granted'});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',ID,{device_kind:(window.MVR_GET||{}).kind||''});};
+const wipe=()=>{for(const n of document.cookie.split(';').map(x=>x.split('=')[0].trim()))if(/^_ga/.test(n))for(const d of ['',location.hostname,'.'+location.hostname.replace(/^download\./,'')])document.cookie=n+'=; Max-Age=0; path=/'+(d?'; domain='+d:'');};
+window.mvrConsent={get:()=>{try{return localStorage.getItem(K);}catch(e){return null;}},set:v=>{const was=window.mvrConsent.get();try{localStorage.setItem(K,v);}catch(e){}if(v==='yes')load();else{wipe();if(was==='yes'&&window.__mvrGA)location.reload();}}};
+if(c==='yes')load();})();</script>
+</head>
+<body>
+<main>
+  <img class="icon" src="/2/img/icon-336.webp" alt="" width="104" height="104">
+  <h1>Monkey <b>Vine Rush</b> 2</h1>
+
+  <!-- iPhone / iPad, App Store live: on its way there -->
+  <div data-show="ios">
+    <p class="lead noinv" data-t="open_ios">Opening the App Store…</p>
+    <p class="noinv" data-t="tap">Not opening? Tap the button.</p>
+    <p class="lead inv" data-t="inv_lead">A friend has invited you to Monkey Vine Rush 2!</p>
+    <p class="invfree inv" data-t="inv_free">Get 1,000 free coins when you complete level 1!</p>
+    <div class="invbox inv"><small data-t="inv_code">Your friend's code</small><b class="jsInv"></b></div>
+    <a class="btn jsIos noinv" href="https://apps.apple.com/app/id6849065839" data-t="get">Get the game</a>
+    <a class="btn jsIos jsCopyGo inv" href="https://apps.apple.com/app/id6849065839" data-t="inv_go">Copy the code and get the game</a>
+    <p class="invnote inv" data-t="inv_ios">When the game is installed, follow the 3 steps below, then complete level 1 to get your 1,000 coins.</p>
+    <div class="howto inv"><p class="howto-h" data-t="how_h">Where to enter the code</p><ol><li><img class="jsHow" data-n="1" src="/2/img/howto/en-1.webp" width="390" height="844" alt="" loading="lazy"><span data-t="how1">1. Tap “Coins”</span></li><li><img class="jsHow" data-n="2" src="/2/img/howto/en-2.webp" width="390" height="844" alt="" loading="lazy"><span data-t="how2">2. Tap “Got a code from a friend?”</span></li><li><img class="jsHow" data-n="3" src="/2/img/howto/en-3.webp" width="390" height="844" alt="" loading="lazy"><span data-t="how3">3. Paste the code and tap “Use code”</span></li></ol></div>
+  </div>
+
+  <!-- Android, Google Play live -->
+  <div data-show="android">
+    <p class="lead" data-t="open_play">Opening Google Play…</p>
+    <p data-t="tap">Not opening? Tap the button.</p>
+    <a class="btn jsPlay" href="#" data-t="get">Get the game</a>
+  </div>
+
+  <!-- iPhone / iPad before the App Store -->
+  <div data-show="soon-ios">
+    <p class="lead" data-t="soon_ios">Coming soon to the App Store</p>
+    <p data-if="none-live" data-t="sub_none">Monkey Vine Rush 2 is almost here. Check back soon!</p>
+    <p data-if="android-only" data-t="sub_ios_andlive">Monkey Vine Rush 2 is on its way to iPhone and iPad. Until then, it's on Android.</p>
+  </div>
+
+  <!-- Android before Google Play -->
+  <div data-show="soon-android">
+    <p class="lead" data-t="soon">Coming soon to Google Play</p>
+    <p data-if="none-live" data-t="sub_none">Monkey Vine Rush 2 is almost here. Check back soon!</p>
+    <p data-if="apple-only" data-t="soon_sub">Monkey Vine Rush 2 is on its way to Android. Until then, it's on iPhone and iPad.</p>
+  </div>
+
+  <!-- computers and anything else -->
+  <div data-show="other">
+    <div data-if="none-live">
+      <p class="lead" data-t="soon_both">Coming soon to the App Store and Google Play</p>
+      <p data-t="sub_none">Monkey Vine Rush 2 is almost here. Check back soon!</p>
+    </div>
+    <div data-if="both-live apple-only android-only">
+      <p class="lead" data-t="desk">Get Monkey Vine Rush 2 on your phone or tablet</p>
+      <p class="invfree inv" data-t="inv_free">Get 1,000 free coins when you complete level 1!</p>
+    <div class="invbox inv"><small data-t="inv_code">Your friend's code</small><b class="jsInv"></b></div>
+      <p class="invnote inv" data-t="inv_desk">On Android the code is added for you. On iPhone or iPad, follow the 3 steps below. Complete level 1 to get your 1,000 coins.</p>
+      <div class="howto inv"><p class="howto-h" data-t="how_h">Where to enter the code</p><ol><li><img class="jsHow" data-n="1" src="/2/img/howto/en-1.webp" width="390" height="844" alt="" loading="lazy"><span data-t="how1">1. Tap “Coins”</span></li><li><img class="jsHow" data-n="2" src="/2/img/howto/en-2.webp" width="390" height="844" alt="" loading="lazy"><span data-t="how2">2. Tap “Got a code from a friend?”</span></li><li><img class="jsHow" data-n="3" src="/2/img/howto/en-3.webp" width="390" height="844" alt="" loading="lazy"><span data-t="how3">3. Paste the code and tap “Use code”</span></li></ol></div>
+      <div class="qr" id="qr" aria-label="QR code for monkeyvinerush.com/2" role="img"></div>
+      <p data-t="scan">Scan with your phone's camera</p>
+    </div>
+  </div>
+
+  <!-- the two stores: a badge when live, a "coming soon" label when not -->
+  <div class="badges" data-show="other soon">
+    <a data-store="apple-live" href="https://apps.apple.com/app/id6849065839" class="jsIos"><img src="/img/app-store-badge.svg" alt="Download on the App Store" width="174" height="58"></a>
+    <span data-store="apple-soon" class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.8zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span data-t="app_soon">App Store: coming soon</span></span>
+    <a data-store="android-live" class="jsPlaySlot" href="https://play.google.com/store/apps/details?id=com.grimmittgames.vinerush2"><img src="/img/google-play-badge.png" alt="Get it on Google Play" width="195" height="58"></a>
+    <span data-store="android-soon" class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.3-9.4L4 2.6zm10.4 8.3 2.6-2.6L5.6 1.9c-.4-.2-.8-.3-1.1-.2l9.9 9.2zm0 2.2-9.9 9.2c.3.1.7 0 1.1-.2l11.4-6.4-2.6-2.6zm6.4-2.6-2.7-1.5-2.8 2.8 2.8 2.8 2.7-1.5c.8-.4.8-1.6 0-2.6z"/></svg><span data-t="play_soon">Google Play: coming soon</span></span>
+  </div>
+
+  <a class="more" href="https://monkeyvinerush.com/" data-t="first">Play the first game: Monkey Vine Rush</a>
+</main>
+<section class="show">
+  <img class="ban" src="/2/img/banner.webp" width="1024" height="500" alt="Five of the monkeys in their outfits">
+  <h2 data-t="g2_h">Now in 3D!</h2><p data-t="g2_p">Run, slide and swing through 24 worlds: grab bananas, dodge obstacles, spot the odd thing on clue levels and beat the bosses.</p>
+  <div class="worlds"><img src="/2/img/worlds/0.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/1.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/2.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/3.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/4.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/5.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/6.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/7.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/8.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/9.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/10.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/11.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/12.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/13.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/14.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/15.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/16.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/17.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/18.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/19.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/20.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/21.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/22.webp" width="640" height="300" alt="" loading="lazy"><img src="/2/img/worlds/23.webp" width="640" height="300" alt="" loading="lazy"></div>
+</section>
+
+<noscript><p style="text-align:center;color:#eaf7ee">Monkey Vine Rush 2: out now on the App Store and Google Play.</p></noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+(() => {
+  const G = window.MVR_GET; if (!G) return;
+  // a few words in the visitor's own language (the same languages as the game)
+  const T = {
+    es:{first:"Juega al primero: Monkey Vine Rush",g2_h:"¡Ahora en 3D!",g2_p:"Corre, deslízate y balancéate por 24 mundos: coge plátanos, esquiva obstáculos, encuentra lo que no encaja en los niveles de pistas y vence a los jefes.",inv_free:"¡Consigue 1000 monedas gratis al completar el nivel 1!",inv_lead:"¡Un amigo te ha invitado a Monkey Vine Rush 2!",inv_code:"El código de tu amigo",inv_go:"Copiar el código y conseguir el juego",inv_ios:"Cuando tengas el juego, sigue los 3 pasos de abajo y completa el nivel 1 para recibir tus 1000 monedas.",inv_desk:"En Android el código se añade solo. En iPhone o iPad, sigue los 3 pasos de abajo. Completa el nivel 1 para recibir tus 1000 monedas.",open_ios:'Abriendo el App Store…',open_play:'Abriendo Google Play…',tap:'¿No se abre? Toca el botón.',get:'Consigue el juego',soon:'Muy pronto en Google Play',soon_sub:'Monkey Vine Rush 2 llegará pronto a Android. Mientras tanto, está en iPhone y iPad.',desk:'Consigue Monkey Vine Rush 2 en tu móvil o tableta',scan:'Escanea con la cámara de tu móvil',play_soon:'Google Play: muy pronto',more:'Más sobre el juego',pill:'Muy pronto',soon_ios:'Muy pronto en el App Store',soon_both:'Muy pronto en el App Store y Google Play',sub_none:'Monkey Vine Rush 2 ya casi está aquí. ¡Vuelve pronto!',sub_ios_andlive:'Monkey Vine Rush 2 llegará pronto a iPhone y iPad. Mientras tanto, está en Android.',app_soon:'App Store: muy pronto',how_h:"Dónde poner el código",how1:"1. Toca «Monedas»",how2:"2. Toca «¿Tienes un código de un amigo?»",how3:"3. Pega el código y toca «Usar código»"},
+    fr:{first:"Jouer au premier jeu : Monkey Vine Rush",g2_h:"Maintenant en 3D !",g2_p:"Cours, glisse et balance-toi dans 24 mondes : attrape des bananes, esquive les obstacles, trouve l’intrus dans les niveaux indice et bats les boss.",inv_free:"Reçois 1 000 pièces gratuites en terminant le niveau 1 !",inv_lead:"Un ami t’invite à jouer à Monkey Vine Rush 2 !",inv_code:"Le code de ton ami",inv_go:"Copier le code et obtenir le jeu",inv_ios:"Une fois le jeu installé, suis les 3 étapes ci-dessous, puis termine le niveau 1 pour recevoir tes 1 000 pièces.",inv_desk:"Sur Android, le code est ajouté tout seul. Sur iPhone ou iPad, suis les 3 étapes ci-dessous. Termine le niveau 1 pour recevoir tes 1 000 pièces.",open_ios:'Ouverture de l’App Store…',open_play:'Ouverture de Google Play…',tap:'Rien ne s’ouvre ? Touche le bouton.',get:'Obtenir le jeu',soon:'Bientôt sur Google Play',soon_sub:'Monkey Vine Rush 2 arrive bientôt sur Android. En attendant, il est sur iPhone et iPad.',desk:'Obtiens Monkey Vine Rush 2 sur ton téléphone ou ta tablette',scan:'Scanne avec l’appareil photo de ton téléphone',play_soon:'Google Play : bientôt',more:'En savoir plus sur le jeu',pill:'Bientôt',soon_ios:'Bientôt sur l’App Store',soon_both:'Bientôt sur l’App Store et Google Play',sub_none:'Monkey Vine Rush 2 arrive très bientôt. Reviens vite !',sub_ios_andlive:'Monkey Vine Rush 2 arrive bientôt sur iPhone et iPad. En attendant, il est sur Android.',app_soon:'App Store : bientôt',how_h:"Où saisir le code",how1:"1. Touche « Pièces »",how2:"2. Touche « Un ami t’a donné un code ? »",how3:"3. Colle le code et touche « Utiliser le code »"},
+    de:{first:"Zum ersten Spiel: Monkey Vine Rush",g2_h:"Jetzt in 3D!",g2_p:"Lauf, rutsch und schwing dich durch 24 Welten: Schnapp dir Bananen, weich Hindernissen aus, finde in Hinweis-Leveln das Seltsame und besiege die Bosse.",inv_free:"Hol dir 1.000 Gratis-Münzen, wenn du Level 1 schaffst!",inv_lead:"Ein Freund hat dich zu Monkey Vine Rush 2 eingeladen!",inv_code:"Der Code deines Freundes",inv_go:"Code kopieren und Spiel holen",inv_ios:"Wenn das Spiel installiert ist, folge den 3 Schritten unten und schaff dann Level 1. Dann bekommst du deine 1.000 Münzen.",inv_desk:"Auf Android wird der Code automatisch eingetragen. Auf iPhone oder iPad folgst du den 3 Schritten unten. Schaff Level 1, dann bekommst du deine 1.000 Münzen.",open_ios:'App Store wird geöffnet…',open_play:'Google Play wird geöffnet…',tap:'Öffnet sich nichts? Tippe auf den Button.',get:'Spiel holen',soon:'Bald bei Google Play',soon_sub:'Monkey Vine Rush 2 kommt bald auf Android. Bis dahin gibt es das Spiel für iPhone und iPad.',desk:'Hol dir Monkey Vine Rush 2 auf dein Handy oder Tablet',scan:'Mit der Handykamera scannen',play_soon:'Google Play: bald verfügbar',more:'Mehr über das Spiel',pill:'Bald verfügbar',soon_ios:'Bald im App Store',soon_both:'Bald im App Store und bei Google Play',sub_none:'Monkey Vine Rush 2 ist fast da. Schau bald wieder vorbei!',sub_ios_andlive:'Monkey Vine Rush 2 kommt bald auf iPhone und iPad. Bis dahin gibt es das Spiel für Android.',app_soon:'App Store: bald verfügbar',how_h:"Wo du den Code eingibst",how1:"1. Tippe auf „Münzen“",how2:"2. Tippe auf „Code von einem Freund?“",how3:"3. Füge den Code ein und tippe auf „Code einlösen“"},
+    pt:{first:"Jogue o primeiro: Monkey Vine Rush",g2_h:"Agora em 3D!",g2_p:"Corra, deslize e balance por 24 mundos: pegue bananas, desvie dos obstáculos, ache o que não combina nas fases de pistas e vença os chefes.",inv_free:"Ganhe 1.000 moedas grátis ao concluir o nível 1!",inv_lead:"Um amigo convidou você para Monkey Vine Rush 2!",inv_code:"O código do seu amigo",inv_go:"Copiar o código e baixar o jogo",inv_ios:"Depois de instalar, siga os 3 passos abaixo e conclua o nível 1 para ganhar suas 1.000 moedas.",inv_desk:"No Android, o código entra sozinho. No iPhone ou iPad, siga os 3 passos abaixo. Conclua o nível 1 para ganhar suas 1.000 moedas.",open_ios:'Abrindo a App Store…',open_play:'Abrindo o Google Play…',tap:'Não abriu? Toque no botão.',get:'Baixar o jogo',soon:'Em breve no Google Play',soon_sub:'Monkey Vine Rush 2 chega em breve ao Android. Enquanto isso, está no iPhone e iPad.',desk:'Tenha Monkey Vine Rush 2 no seu celular ou tablet',scan:'Escaneie com a câmera do celular',play_soon:'Google Play: em breve',more:'Mais sobre o jogo',pill:'Em breve',soon_ios:'Em breve na App Store',soon_both:'Em breve na App Store e no Google Play',sub_none:'Monkey Vine Rush 2 está quase chegando. Volte em breve!',sub_ios_andlive:'Monkey Vine Rush 2 chega em breve ao iPhone e iPad. Enquanto isso, está no Android.',app_soon:'App Store: em breve',how_h:"Onde colocar o código",how1:"1. Toque em “Moedas”",how2:"2. Toque em “Ganhou um código de um amigo?”",how3:"3. Cole o código e toque em “Usar código”"},
+    it:{first:"Gioca al primo: Monkey Vine Rush",g2_h:"Ora in 3D!",g2_p:"Corri, scivola e dondolati in 24 mondi: prendi banane, schiva gli ostacoli, trova l’intruso nei livelli indizio e batti i boss.",inv_free:"Ricevi 1.000 monete gratis completando il livello 1!",inv_lead:"Un amico ti ha invitato a Monkey Vine Rush 2!",inv_code:"Il codice del tuo amico",inv_go:"Copia il codice e scarica il gioco",inv_ios:"Quando il gioco è installato, segui i 3 passaggi qui sotto, poi completa il livello 1 per ricevere le tue 1.000 monete.",inv_desk:"Su Android il codice viene aggiunto da solo. Su iPhone o iPad, segui i 3 passaggi qui sotto. Completa il livello 1 per ricevere le tue 1.000 monete.",open_ios:'Apertura dell’App Store…',open_play:'Apertura di Google Play…',tap:'Non si apre? Tocca il pulsante.',get:'Scarica il gioco',soon:'Presto su Google Play',soon_sub:'Monkey Vine Rush 2 arriva presto su Android. Nel frattempo è su iPhone e iPad.',desk:'Scarica Monkey Vine Rush 2 sul telefono o sul tablet',scan:'Inquadra con la fotocamera del telefono',play_soon:'Google Play: presto',more:'Scopri di più sul gioco',pill:'Presto disponibile',soon_ios:'Presto sull’App Store',soon_both:'Presto sull’App Store e su Google Play',sub_none:'Monkey Vine Rush 2 è quasi qui. Torna presto!',sub_ios_andlive:'Monkey Vine Rush 2 arriva presto su iPhone e iPad. Nel frattempo è su Android.',app_soon:'App Store: presto',how_h:"Dove inserire il codice",how1:"1. Tocca “Monete”",how2:"2. Tocca “Hai un codice da un amico?”",how3:"3. Incolla il codice e tocca “Usa il codice”"},
+    nl:{first:"Speel het eerste spel: Monkey Vine Rush",g2_h:"Nu in 3D!",g2_p:"Ren, glijd en slinger door 24 werelden: pak bananen, ontwijk obstakels, vind wat er niet hoort in de speurlevels en versla de eindbazen.",inv_free:"Krijg 1.000 gratis munten als je level 1 haalt!",inv_lead:"Een vriend heeft je uitgenodigd voor Monkey Vine Rush 2!",inv_code:"De code van je vriend",inv_go:"Kopieer de code en haal het spel",inv_ios:"Volg als het spel geïnstalleerd is de 3 stappen hieronder en haal daarna level 1. Dan krijg je je 1.000 munten.",inv_desk:"Op Android wordt de code vanzelf toegevoegd. Volg op iPhone of iPad de 3 stappen hieronder. Haal level 1 om je 1.000 munten te krijgen.",open_ios:'App Store wordt geopend…',open_play:'Google Play wordt geopend…',tap:'Opent er niets? Tik op de knop.',get:'Download het spel',soon:'Binnenkort in Google Play',soon_sub:'Monkey Vine Rush 2 komt binnenkort naar Android. Tot die tijd is het er voor iPhone en iPad.',desk:'Speel Monkey Vine Rush 2 op je telefoon of tablet',scan:'Scan met de camera van je telefoon',play_soon:'Google Play: binnenkort',more:'Meer over het spel',pill:'Binnenkort',soon_ios:'Binnenkort in de App Store',soon_both:'Binnenkort in de App Store en Google Play',sub_none:'Monkey Vine Rush 2 is er bijna. Kom snel terug!',sub_ios_andlive:'Monkey Vine Rush 2 komt binnenkort naar iPhone en iPad. Tot die tijd is het er voor Android.',app_soon:'App Store: binnenkort',how_h:"Waar je de code invult",how1:"1. Tik op ‘Munten’",how2:"2. Tik op ‘Code van een vriend gekregen?’",how3:"3. Plak de code en tik op ‘Code gebruiken’"},
+    pl:{first:"Zagraj w pierwszą grę: Monkey Vine Rush",g2_h:"Teraz w 3D!",g2_p:"Biegaj, ślizgaj się i huśtaj przez 24 światy: łap banany, omijaj przeszkody, znajdź to, co nie pasuje na poziomach z zagadką, i pokonaj bossów.",inv_free:"Odbierz 1000 darmowych monet po ukończeniu poziomu 1!",inv_lead:"Znajomy zaprasza cię do Monkey Vine Rush 2!",inv_code:"Kod twojego znajomego",inv_go:"Skopiuj kod i pobierz grę",inv_ios:"Po instalacji wykonaj 3 kroki poniżej, a potem ukończ poziom 1, aby dostać swoje 1000 monet.",inv_desk:"Na Androidzie kod dodaje się sam. Na iPhonie lub iPadzie wykonaj 3 kroki poniżej. Ukończ poziom 1, aby dostać swoje 1000 monet.",open_ios:'Otwieranie App Store…',open_play:'Otwieranie Google Play…',tap:'Nic się nie otwiera? Stuknij przycisk.',get:'Pobierz grę',soon:'Wkrótce w Google Play',soon_sub:'Monkey Vine Rush 2 wkrótce trafi na Androida. Na razie jest na iPhone’a i iPada.',desk:'Pobierz Monkey Vine Rush 2 na telefon lub tablet',scan:'Zeskanuj aparatem telefonu',play_soon:'Google Play: wkrótce',more:'Więcej o grze',pill:'Już wkrótce',soon_ios:'Wkrótce w App Store',soon_both:'Wkrótce w App Store i Google Play',sub_none:'Monkey Vine Rush 2 już prawie jest. Zajrzyj wkrótce!',sub_ios_andlive:'Monkey Vine Rush 2 wkrótce trafi na iPhone’a i iPada. Na razie jest na Androida.',app_soon:'App Store: wkrótce',how_h:"Gdzie wpisać kod",how1:"1. Stuknij „Monety”",how2:"2. Stuknij „Masz kod od znajomego?”",how3:"3. Wklej kod i stuknij „Użyj kodu”"},
+    sv:{first:"Spela det första spelet: Monkey Vine Rush",g2_h:"Nu i 3D!",g2_p:"Spring, glid och svinga dig genom 24 världar: ta bananer, väj för hinder, hitta det som inte hör hemma på ledtrådsnivåerna och besegra bossarna.",inv_free:"Få 1 000 gratis mynt när du klarar nivå 1!",inv_lead:"En vän har bjudit in dig till Monkey Vine Rush 2!",inv_code:"Din väns kod",inv_go:"Kopiera koden och hämta spelet",inv_ios:"När spelet är installerat följer du de 3 stegen nedan och klarar sedan nivå 1 för att få dina 1 000 mynt.",inv_desk:"På Android läggs koden till automatiskt. På iPhone eller iPad följer du de 3 stegen nedan. Klara nivå 1 för att få dina 1 000 mynt.",open_ios:'Öppnar App Store…',open_play:'Öppnar Google Play…',tap:'Öppnas inget? Tryck på knappen.',get:'Hämta spelet',soon:'Snart på Google Play',soon_sub:'Monkey Vine Rush 2 kommer snart till Android. Tills dess finns det för iPhone och iPad.',desk:'Hämta Monkey Vine Rush 2 till din mobil eller surfplatta',scan:'Skanna med mobilens kamera',play_soon:'Google Play: snart',more:'Mer om spelet',pill:'Kommer snart',soon_ios:'Snart i App Store',soon_both:'Snart i App Store och på Google Play',sub_none:'Monkey Vine Rush 2 är nästan här. Kom tillbaka snart!',sub_ios_andlive:'Monkey Vine Rush 2 kommer snart till iPhone och iPad. Tills dess finns det för Android.',app_soon:'App Store: snart',how_h:"Var du skriver in koden",how1:"1. Tryck på ”Mynt”",how2:"2. Tryck på ”Fått en kod av en vän?”",how3:"3. Klistra in koden och tryck på ”Använd kod”"},
+    ru:{first:"Первая игра: Monkey Vine Rush",g2_h:"Теперь в 3D!",g2_p:"Беги, скользи и качайся через 24 мира: собирай бананы, уворачивайся от препятствий, находи лишнее на уровнях с загадкой и побеждай боссов.",inv_free:"Получи 1000 бесплатных монет, когда пройдёшь уровень 1!",inv_lead:"Друг приглашает тебя в Monkey Vine Rush 2!",inv_code:"Код твоего друга",inv_go:"Скопировать код и скачать игру",inv_ios:"Когда игра установится, выполни 3 шага ниже, а потом пройди уровень 1, чтобы получить свои 1000 монет.",inv_desk:"На Android код добавится сам. На iPhone или iPad выполни 3 шага ниже. Пройди уровень 1, чтобы получить свои 1000 монет.",open_ios:'Открываем App Store…',open_play:'Открываем Google Play…',tap:'Не открывается? Нажмите кнопку.',get:'Скачать игру',soon:'Скоро в Google Play',soon_sub:'Monkey Vine Rush 2 скоро появится на Android. А пока игра есть на iPhone и iPad.',desk:'Скачайте Monkey Vine Rush 2 на телефон или планшет',scan:'Отсканируйте камерой телефона',play_soon:'Google Play: скоро',more:'Подробнее об игре',pill:'Скоро',soon_ios:'Скоро в App Store',soon_both:'Скоро в App Store и Google Play',sub_none:'Monkey Vine Rush 2 уже совсем скоро. Заходите позже!',sub_ios_andlive:'Monkey Vine Rush 2 скоро появится на iPhone и iPad. А пока игра есть на Android.',app_soon:'App Store: скоро',how_h:"Куда ввести код",how1:"1. Нажми «Монеты»",how2:"2. Нажми «Есть код от друга?»",how3:"3. Вставь код и нажми «Ввести код»"},
+    zh:{first:"玩第一款游戏：Monkey Vine Rush",g2_h:"全新3D！",g2_p:"在24个世界里奔跑、滑行、荡藤蔓：收集香蕉，躲开障碍，在线索关卡找出不对劲的东西，打败首领。",inv_free:"完成第1关，免费领取 1,000 金币！",inv_lead:"好友邀请你来玩 Monkey Vine Rush 2！",inv_code:"好友的邀请码",inv_go:"复制邀请码并获取游戏",inv_ios:"安装游戏后，按照下面 3 个步骤操作，再完成第1关，即可获得 1,000 金币。",inv_desk:"在 Android 上邀请码会自动添加。在 iPhone 或 iPad 上，请按照下面 3 个步骤操作。完成第1关即可获得 1,000 金币。",open_ios:'正在打开 App Store…',open_play:'正在打开 Google Play…',tap:'没有打开？请点按钮。',get:'获取游戏',soon:'即将登陆 Google Play',soon_sub:'Monkey Vine Rush 2 即将登陆 Android。现在可在 iPhone 和 iPad 上畅玩。',desk:'在手机或平板上获取 Monkey Vine Rush 2',scan:'用手机相机扫描',play_soon:'Google Play：即将推出',more:'了解游戏详情',pill:'即将推出',soon_ios:'即将登陆 App Store',soon_both:'即将登陆 App Store 和 Google Play',sub_none:'Monkey Vine Rush 2 即将推出，敬请期待！',sub_ios_andlive:'Monkey Vine Rush 2 即将登陆 iPhone 和 iPad。现在可在 Android 上畅玩。',app_soon:'App Store：即将推出',how_h:"在哪里输入邀请码",how1:"1. 点按“金币”",how2:"2. 点按“有好友的邀请码？”",how3:"3. 粘贴邀请码，点按“使用邀请码”"},
+    'zh-TW':{first:"玩第一款遊戲：Monkey Vine Rush",g2_h:"全新3D！",g2_p:"在24個世界裡奔跑、滑行、蕩藤蔓：收集香蕉，躲開障礙，在線索關卡找出不對勁的東西，打敗首領。",inv_free:"完成第1關，免費領取 1,000 金幣！",inv_lead:"好友邀請你來玩 Monkey Vine Rush 2！",inv_code:"好友的邀請碼",inv_go:"複製邀請碼並取得遊戲",inv_ios:"安裝遊戲後，依照下面 3 個步驟操作，再完成第1關，即可獲得 1,000 金幣。",inv_desk:"在 Android 上邀請碼會自動加入。在 iPhone 或 iPad 上，請依照下面 3 個步驟操作。完成第1關即可獲得 1,000 金幣。",open_ios:'正在開啟 App Store…',open_play:'正在開啟 Google Play…',tap:'沒有開啟？請點按鈕。',get:'取得遊戲',soon:'即將登上 Google Play',soon_sub:'Monkey Vine Rush 2 即將登上 Android。現在可在 iPhone 和 iPad 上暢玩。',desk:'在手機或平板上取得 Monkey Vine Rush 2',scan:'用手機相機掃描',play_soon:'Google Play：即將推出',more:'了解遊戲詳情',pill:'即將推出',soon_ios:'即將登上 App Store',soon_both:'即將登上 App Store 和 Google Play',sub_none:'Monkey Vine Rush 2 即將推出，敬請期待！',sub_ios_andlive:'Monkey Vine Rush 2 即將登上 iPhone 和 iPad。現在可在 Android 上暢玩。',app_soon:'App Store：即將推出',how_h:"在哪裡輸入邀請碼",how1:"1. 點按「金幣」",how2:"2. 點按「有好友的邀請碼？」",how3:"3. 貼上邀請碼，點按「使用邀請碼」"},
+    ja:{first:"1作目で遊ぶ：Monkey Vine Rush",g2_h:"3Dになって登場！",g2_p:"24のワールドを走って、すべって、つるでわたろう。バナナを集め、障害物をよけ、手がかりレベルでおかしなものを見つけ、ボスをたおそう。",inv_free:"レベル1をクリアすると 1,000 コインを無料でゲット！",inv_lead:"友だちから Monkey Vine Rush 2 に招待されました！",inv_code:"友だちのコード",inv_go:"コードをコピーしてゲームを入手",inv_ios:"インストールしたら下の 3 つの手順でコードを入れて、レベル1をクリアすると 1,000 コインもらえます。",inv_desk:"Android ではコードが自動で入ります。iPhone や iPad では下の 3 つの手順でコードを入れてください。レベル1をクリアすると 1,000 コインもらえます。",open_ios:'App Store を開いています…',open_play:'Google Play を開いています…',tap:'開かない場合はボタンをタップしてください。',get:'ゲームを入手',soon:'Google Play に近日登場',soon_sub:'Monkey Vine Rush 2 はまもなく Android に登場します。それまでは iPhone と iPad で遊べます。',desk:'スマホやタブレットで Monkey Vine Rush 2 を入手',scan:'スマホのカメラでスキャン',play_soon:'Google Play：近日公開',more:'ゲームについて詳しく',pill:'近日登場',soon_ios:'App Store に近日登場',soon_both:'App Store と Google Play に近日登場',sub_none:'Monkey Vine Rush 2 はもうすぐ登場。お楽しみに！',sub_ios_andlive:'Monkey Vine Rush 2 はまもなく iPhone と iPad に登場します。それまでは Android で遊べます。',app_soon:'App Store：近日公開',how_h:"コードを入れる場所",how1:"1.「コイン」をタップ",how2:"2.「友だちのコードがある？」をタップ",how3:"3. コードを貼り付けて「コードを使う」をタップ"},
+    ko:{first:"첫 번째 게임 하기: Monkey Vine Rush",g2_h:"이제 3D로!",g2_p:"24개 월드를 달리고, 미끄러지고, 덩굴을 타세요: 바나나를 모으고, 장애물을 피하고, 단서 레벨에서 이상한 것을 찾고, 보스를 물리치세요.",inv_free:"레벨 1을 클리어하면 1,000 코인을 무료로 받아요!",inv_lead:"친구가 Monkey Vine Rush 2에 초대했어요!",inv_code:"친구 코드",inv_go:"코드 복사하고 게임 받기",inv_ios:"게임을 설치한 뒤 아래 3단계를 따라 하고 레벨 1을 클리어하면 1,000 코인을 받아요.",inv_desk:"Android에서는 코드가 자동으로 들어가요. iPhone이나 iPad에서는 아래 3단계를 따라 하세요. 레벨 1을 클리어하면 1,000 코인을 받아요.",open_ios:'App Store를 여는 중…',open_play:'Google Play를 여는 중…',tap:'열리지 않나요? 버튼을 탭하세요.',get:'게임 받기',soon:'Google Play 출시 예정',soon_sub:'Monkey Vine Rush 2가 곧 Android에 출시됩니다. 그동안 iPhone과 iPad에서 즐겨 보세요.',desk:'휴대폰이나 태블릿에서 Monkey Vine Rush 2를 받으세요',scan:'휴대폰 카메라로 스캔하세요',play_soon:'Google Play: 출시 예정',more:'게임 더 알아보기',pill:'출시 예정',soon_ios:'App Store 출시 예정',soon_both:'App Store와 Google Play 출시 예정',sub_none:'Monkey Vine Rush 2가 곧 찾아옵니다. 조금만 기다려 주세요!',sub_ios_andlive:'Monkey Vine Rush 2가 곧 iPhone과 iPad에 출시됩니다. 그동안 Android에서 즐겨 보세요.',app_soon:'App Store: 출시 예정',how_h:"코드 입력하는 곳",how1:"1. \"코인\"을 탭하세요",how2:"2. \"친구 코드가 있나요?\"를 탭하세요",how3:"3. 코드를 붙여 넣고 \"코드 사용\"을 탭하세요"},
+    tr:{first:"İlk oyunu oyna: Monkey Vine Rush",g2_h:"Artık 3D!",g2_p:"24 dünyada koş, kay ve sallan: muzları topla, engellerden kaç, ipucu seviyelerinde uymayanı bul ve patronları yen.",inv_free:"Seviye 1'i bitirince 1.000 ücretsiz jeton al!",inv_lead:"Bir arkadaşın seni Monkey Vine Rush 2’a davet etti!",inv_code:"Arkadaşının kodu",inv_go:"Kodu kopyala ve oyunu indir",inv_ios:"Oyun yüklenince aşağıdaki 3 adımı izle, sonra 1.000 jetonunu almak için Seviye 1'i bitir.",inv_desk:"Android’de kod kendiliğinden eklenir. iPhone veya iPad’de aşağıdaki 3 adımı izle. 1.000 jetonunu almak için Seviye 1'i bitir.",open_ios:'App Store açılıyor…',open_play:'Google Play açılıyor…',tap:'Açılmadı mı? Düğmeye dokun.',get:'Oyunu indir',soon:'Yakında Google Play’de',soon_sub:'Monkey Vine Rush 2 yakında Android’de. O zamana kadar iPhone ve iPad’de oynayabilirsin.',desk:'Monkey Vine Rush 2’ı telefonuna veya tabletine indir',scan:'Telefonunun kamerasıyla tara',play_soon:'Google Play: yakında',more:'Oyun hakkında daha fazlası',pill:'Çok yakında',soon_ios:'Yakında App Store’da',soon_both:'Yakında App Store ve Google Play’de',sub_none:'Monkey Vine Rush 2 neredeyse geldi. Yakında tekrar uğra!',sub_ios_andlive:'Monkey Vine Rush 2 yakında iPhone ve iPad’de. O zamana kadar Android’de oynayabilirsin.',app_soon:'App Store: yakında',how_h:"Kodu nereye gireceksin",how1:"1. “Jeton”a dokun",how2:"2. “Arkadaşından kod mu aldın?” seçeneğine dokun",how3:"3. Kodu yapıştır ve “Kodu kullan”a dokun"},
+    id:{first:"Mainkan game pertama: Monkey Vine Rush",g2_h:"Kini dalam 3D!",g2_p:"Lari, meluncur, dan berayun melewati 24 dunia: ambil pisang, hindari rintangan, temukan yang janggal di level petunjuk, dan kalahkan para bos.",inv_free:"Dapatkan 1.000 koin gratis saat menyelesaikan level 1!",inv_lead:"Temanmu mengundangmu ke Monkey Vine Rush 2!",inv_code:"Kode temanmu",inv_go:"Salin kode dan dapatkan gamenya",inv_ios:"Setelah game terpasang, ikuti 3 langkah di bawah, lalu selesaikan level 1 untuk dapat 1.000 koinmu.",inv_desk:"Di Android kode ditambahkan otomatis. Di iPhone atau iPad, ikuti 3 langkah di bawah. Selesaikan level 1 untuk dapat 1.000 koinmu.",open_ios:'Membuka App Store…',open_play:'Membuka Google Play…',tap:'Tidak terbuka? Ketuk tombolnya.',get:'Dapatkan gamenya',soon:'Segera hadir di Google Play',soon_sub:'Monkey Vine Rush 2 segera hadir di Android. Sementara itu, mainkan di iPhone dan iPad.',desk:'Dapatkan Monkey Vine Rush 2 di ponsel atau tabletmu',scan:'Pindai dengan kamera ponselmu',play_soon:'Google Play: segera hadir',more:'Selengkapnya tentang game ini',pill:'Segera hadir',soon_ios:'Segera hadir di App Store',soon_both:'Segera hadir di App Store dan Google Play',sub_none:'Monkey Vine Rush 2 hampir tiba. Kunjungi lagi nanti!',sub_ios_andlive:'Monkey Vine Rush 2 segera hadir di iPhone dan iPad. Sementara itu, mainkan di Android.',app_soon:'App Store: segera hadir',how_h:"Tempat memasukkan kode",how1:"1. Ketuk “Koin”",how2:"2. Ketuk “Punya kode dari teman?”",how3:"3. Tempel kode lalu ketuk “Pakai kode”"}
+  };
+  const langs = (navigator.languages || [navigator.language || 'en']).map(l => String(l));
+  let code = 'en';
+  for (const l of langs){ const low = l.toLowerCase();
+    if (/^zh-(tw|hk|mo|hant)/.test(low) || low === 'zh-hant'){ code = 'zh-TW'; break; }
+    const two = low.slice(0, 2); if (T[two]){ code = two; break; } if (two === 'en') break; }
+  if (T[code]){ document.documentElement.lang = code; for (const el of document.querySelectorAll('[data-t]')){ const v = T[code][el.dataset.t]; if (v) el.textContent = v; } }
+  for (const im of document.querySelectorAll('.jsHow')) im.src = `/2/img/howto/${T[code] ? code : 'en'}-${im.dataset.n}.webp`;
+  for (const a of document.querySelectorAll('.jsIos')) a.href = G.IOS;
+  for (const b of document.querySelectorAll('.jsInv')) b.textContent = G.inv;
+  // iPhone invite: copy the code (a tap is needed for that), then on to the App Store
+  for (const a of document.querySelectorAll('.jsCopyGo')) a.onclick = e => { e.preventDefault(); const go = () => location.href = G.IOS;
+    try { navigator.clipboard.writeText(G.inv).then(go, go); } catch (err){ go(); } };
+  for (const a of document.querySelectorAll('.jsPlay')) a.href = G.PLAY;
+  for (const a of document.querySelectorAll('.jsPlaySlot')) a.href = G.PLAY;
+  // a QR code back to this page, for people reading the post on a computer (only once a store is live)
+  if (G.kind === 'other' && (G.APPLE_LIVE || G.ANDROID_LIVE) && window.qrcode){ try { const q = qrcode(0, 'M'); q.addData('https://monkeyvinerush.com/2/' + (G.inv ? '?i=' + G.inv : '')); q.make(); document.getElementById('qr').innerHTML = q.createSvgTag({ cellSize: 6, margin: 0, scalable: true }); } catch (e) {} }
+})();
+</script>
+<div class="ckbar" id="ckBar" role="dialog" aria-live="polite" aria-label="Cookie Policy" hidden>
+  <p><span id="ckTxt">We'd like to use Google Analytics cookies to see how people use this site, so we can make it better. They're only set if you accept.</span> <a id="ckPol" href="https://monkeyvinerush.com/cookies/">Cookie policy</a></p>
+  <div class="ckbtns"><button type="button" class="ckb ghost" data-ck="no">Reject</button><button type="button" class="ckb" data-ck="yes">Accept</button></div>
+</div>
+<style>.ckbar{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;width:min(720px,calc(100% - 24px));box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 18px;border-radius:20px;background:rgba(6,23,15,.96);border:1.5px solid rgba(255,210,63,.55);box-shadow:0 18px 50px rgba(0,0,0,.5);color:#eaf7ee;font-family:'Fredoka',system-ui,sans-serif;font-size:16px;line-height:1.45;text-align:left}
+.ckbar[hidden]{display:none}.ckbar p{margin:0;flex:1 1 300px}.ckbar a{color:#ffd23f;font-weight:600}.ckbtns{display:flex;gap:10px;flex:0 0 auto;margin-left:auto}
+.ckb{font:inherit;font-weight:700;font-size:1rem;background:#ffd23f;color:#3a2210;border:0;border-radius:999px;padding:10px 22px;cursor:pointer;box-shadow:0 4px 0 #c48a12}
+.ckb.ghost{background:transparent;color:#eaf7ee;box-shadow:none;border:1.5px solid rgba(255,255,255,.4)}
+@media (max-width:520px){.ckbtns{width:100%}.ckb{flex:1}}</style>
+<script>(()=>{const bar=document.getElementById('ckBar'),C=window.mvrConsent;if(!bar||!C)return;
+const CK={"es":{"t":"Nos gustaría usar cookies de Google Analytics para ver cómo se usa este sitio y así mejorarlo. Solo se instalan si las aceptas.","p":"Política de cookies","no":"Rechazar","yes":"Aceptar"},"fr":{"t":"Nous aimerions utiliser des cookies Google Analytics pour voir comment ce site est utilisé et l’améliorer. Ils ne sont déposés que si tu acceptes.","p":"Politique de cookies","no":"Refuser","yes":"Accepter"},"de":{"t":"Wir möchten Google-Analytics-Cookies verwenden, um zu sehen, wie diese Website genutzt wird, und sie zu verbessern. Sie werden nur gesetzt, wenn du zustimmst.","p":"Cookie-Richtlinie","no":"Ablehnen","yes":"Akzeptieren"},"pt":{"t":"Gostaríamos de usar cookies do Google Analytics para ver como o site é usado e melhorá-lo. Eles só são definidos se você aceitar.","p":"Política de cookies","no":"Recusar","yes":"Aceitar"},"it":{"t":"Vorremmo usare i cookie di Google Analytics per capire come viene usato questo sito e migliorarlo. Vengono impostati solo se accetti.","p":"Cookie policy","no":"Rifiuta","yes":"Accetta"},"nl":{"t":"We willen graag cookies van Google Analytics gebruiken om te zien hoe deze site wordt gebruikt, zodat we hem kunnen verbeteren. Ze worden alleen geplaatst als je akkoord gaat.","p":"Cookiebeleid","no":"Weigeren","yes":"Accepteren"},"pl":{"t":"Chcielibyśmy używać plików cookie Google Analytics, aby sprawdzać, jak korzystasz z tej strony, i ją ulepszać. Są zapisywane tylko wtedy, gdy się zgodzisz.","p":"Polityka plików cookie","no":"Odrzucam","yes":"Akceptuję"},"sv":{"t":"Vi vill gärna använda cookies från Google Analytics för att se hur sajten används och göra den bättre. De sätts bara om du godkänner.","p":"Cookiepolicy","no":"Avvisa","yes":"Godkänn"},"ru":{"t":"Мы хотели бы использовать файлы cookie Google Analytics, чтобы понимать, как люди пользуются сайтом, и делать его лучше. Они сохраняются, только если ты согласишься.","p":"Политика cookie","no":"Отклонить","yes":"Принять"},"zh":{"t":"我们想使用 Google Analytics 分析 Cookie，了解大家如何使用本网站，以便改进它。只有在你同意后才会设置这些 Cookie。","p":"Cookie 政策","no":"拒绝","yes":"接受"},"zh-TW":{"t":"我們想使用 Google Analytics 分析 Cookie，了解大家如何使用本網站，以便改進它。只有在你同意後才會設定這些 Cookie。","p":"Cookie 政策","no":"拒絕","yes":"接受"},"ja":{"t":"このサイトがどのように使われているかを知って改善するため、Google アナリティクスの Cookie を使いたいと考えています。同意した場合にのみ設定されます。","p":"Cookie ポリシー","no":"拒否する","yes":"同意する"},"ko":{"t":"이 사이트가 어떻게 사용되는지 알고 더 좋게 만들기 위해 Google 애널리틱스 쿠키를 사용하고 싶어요. 동의한 경우에만 설정돼요.","p":"쿠키 정책","no":"거부","yes":"동의"},"tr":{"t":"Bu sitenin nasıl kullanıldığını görüp geliştirmek için Google Analytics çerezlerini kullanmak istiyoruz. Yalnızca kabul edersen ayarlanırlar.","p":"Çerez politikası","no":"Reddet","yes":"Kabul et"},"id":{"t":"Kami ingin memakai cookie Google Analytics untuk melihat bagaimana situs ini digunakan agar bisa kami perbaiki. Cookie hanya dipasang jika kamu setuju.","p":"Kebijakan cookie","no":"Tolak","yes":"Terima"}};
+const l=document.documentElement.lang,k=CK[l];
+if(k){document.getElementById('ckTxt').textContent=k.t;const a=document.getElementById('ckPol');a.textContent=k.p;a.href='https://monkeyvinerush.com/'+l+'/cookies/';bar.querySelector('[data-ck="no"]').textContent=k.no;bar.querySelector('[data-ck="yes"]').textContent=k.yes;}
+if(!C.get())bar.hidden=false;
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ck]');if(b){C.set(b.dataset.ck);bar.hidden=true;return;}
+/* which store button people tap (only counted once they've accepted) */
+const st=e.target.closest&&e.target.closest('a[data-store]');if(st&&window.__mvrGA&&window.gtag)gtag('event','store_click',{store:st.dataset.store.split('-')[0],device_kind:(window.MVR_GET||{}).kind||'',transport_type:'beacon'});});})();</script>
+</body>
+</html>
