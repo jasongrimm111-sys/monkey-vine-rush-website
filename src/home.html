@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/home.css?v=2">
 {{scriptFont}}
 {{autoLang}}
 </head>
@@ -72,10 +72,10 @@
   </div>
 
   <section class="g2" aria-labelledby="g2h">
-    <div class="wrap"><a class="g2card reveal" href="/2/?more">
-      <img src="/img/game2.webp" alt="Monkey Vine Rush 2" width="1024" height="500" loading="lazy">
-      <div class="g2txt"><span class="tag">{{g2tag}}</span><h2 id="g2h">{{g2_h}}</h2><p>{{g2_p}}</p><span class="g2btn">{{g2_btn}}</span></div>
-    </a></div>
+    <div class="wrap"><div class="g2card reveal">
+      {{trailer2}}
+      <div class="g2txt"><img src="/img/game2.webp" alt="Monkey Vine Rush 2" width="1024" height="500" loading="lazy"><span class="tag">{{g2tag}}</span><h2 id="g2h">{{g2_h}}</h2><p>{{g2_p}}</p><a class="g2btn" href="/2/?more">{{g2_btn}}</a></div>
+    </div></div>
   </section>
 
   <section class="block" id="features">
