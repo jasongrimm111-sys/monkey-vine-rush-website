@@ -61,6 +61,8 @@ for (const lang of Object.keys(LANGS)){
     const pageName = tpl.replace('.html', '');
     const url = l => SITE + base(l) + rel;
     const parts = {
+      // Monkey Vine Rush 2's own store buttons: only the stores it is out in (src/game2.json)
+      stores2: (G2.apple ? `<a class="badge-link" href="https://apps.apple.com/app/id${G2.appleId}"><img src="/img/app-store-badge.svg" alt="Monkey Vine Rush 2: ${t('badge_alt')}" width="156" height="52"></a>` : '') + (G2.android ? `<a class="badge-link" href="https://play.google.com/store/apps/details?id=${G2.playId}"><img src="/img/google-play-badge.png" alt="Monkey Vine Rush 2: ${t('badge_play_alt')}" width="175" height="52"></a>` : '') + (G2.apple ? '' : `<span class="ios-soon">${t('ios_soon2')}</span>`),
       g2tag: t(G2.apple || G2.android ? 'g2_new' : 'g2_soon'),
       htmlLang: HTML_LANG[lang] || lang, base:base(lang), canonical:url(lang),
       num_1200: new Intl.NumberFormat(HTML_LANG[lang] || lang).format(1200),
@@ -79,14 +81,13 @@ for (const lang of Object.keys(LANGS)){
     <a class="brand" href="${base(lang)}"${pageName === 'home' ? ' id="homeLink"' : ''}><img src="/img/logo-120.png" alt="" width="50" height="53"><span>Monkey <b>Vine Rush</b></span></a>
     <nav id="mainNav" aria-label="${t('nav_label')}">
       <a href="${base(lang)}"${pageName === 'home' ? ' class="jsHome" aria-current="page"' : ''}>${t('nav_home')}</a>
-      <a href="${pageName === 'home' ? '' : base(lang)}#features">${t('nav_features')}</a>
+      <a href="${pageName === 'home' ? '' : base(lang)}#vine-rush-2" translate="no">Vine Rush 2</a>
+      <a href="${pageName === 'home' ? '' : base(lang)}#vine-rush" translate="no">Vine Rush</a>
       <a href="${base(lang)}support/"${pageName === 'support' ? ' aria-current="page"' : ''}>${t('nav_support')}</a>
       <a href="${base(lang)}privacy/"${pageName === 'privacy' ? ' aria-current="page"' : ''}>${t('nav_privacy')}</a>
       {{langMenu}}
     </nav>
-    <a class="badge-link sm hdr-badge" href="https://apps.apple.com/app/id6825472830"><img src="/img/app-store-badge.svg" alt="${t('badge_alt')}" width="132" height="44"></a>
-    <a class="badge-link sm hdr-badge hdr-play" href="https://play.google.com/store/apps/details?id=com.grimmittgames.vinerush" hidden><img src="/img/google-play-badge.png" alt="${t('badge_play_alt')}" width="148" height="44"></a>
-    <script>(()=>{const u=navigator.userAgent,an=/Android/i.test(u),ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),[ap,gp]=document.querySelectorAll('.hdr-badge');if(!ap||!gp)return;if(an){ap.hidden=true;gp.hidden=false}else if(!ios){gp.hidden=false;gp.classList.add('dual')}})()</script>
+    <a class="getbtn" href="${pageName === 'home' ? '' : base(lang)}#games">${t('get_games')}</a>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="${t('menu')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg></button>
   </div>
 </header>`,
