@@ -78,7 +78,7 @@ for (const lang of Object.keys(LANGS)){
       // the top bar: logo, links (a drop-down panel behind the menu button on phones), language picker, App Store badge
       pageHeader: `<header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="${base(lang)}"${pageName === 'home' ? ' id="homeLink"' : ''}><img src="/img/logo-120.png" alt="" width="50" height="53"><span>Monkey <b>Vine Rush</b></span></a>
+    <a class="brand" href="${base(lang)}"${pageName === 'home' ? ' id="homeLink"' : ''}><img src="/img/logo-120.png?v=2" alt="" width="46" height="46"><span>Monkey <b>Vine Rush</b></span></a>
     <nav id="mainNav" aria-label="${t('nav_label')}">
       <a href="${base(lang)}"${pageName === 'home' ? ' class="jsHome" aria-current="page"' : ''}>${t('nav_home')}</a>
       <a href="${base(lang)}vine-rush-2/" translate="no"${pageName === 'vine-rush-2' ? ' aria-current="page"' : ''}>Vine Rush 2</a>
@@ -93,7 +93,7 @@ for (const lang of Object.keys(LANGS)){
 </header>`,
       footer: `<footer>
   <div class="wrap">
-    <div class="studio"><img src="/img/icon-96.png" alt="" width="40" height="40" style="border-radius:10px"><div><a class="studio-link" href="https://www.grimmittgames.com/">Grimmitt Games</a><small>${t('footer_makers')}</small></div></div>
+    <div class="studio"><img src="/img/icon-96.png?v=2" alt="" width="40" height="40" style="border-radius:10px"><div><a class="studio-link" href="https://www.grimmittgames.com/">Grimmitt Games</a><small>${t('footer_makers')}</small></div></div>
     <div class="links">
       <a href="${base(lang)}"${pageName === 'home' ? ' aria-current="page"' : ''}>${t('nav_home')}</a>
       <a href="${base(lang)}support/"${pageName === 'support' ? ' aria-current="page"' : ''}>${t('nav_support')}</a>
