@@ -304,3 +304,19 @@ footer .social{display:flex;flex-wrap:wrap;align-items:center;gap:10px;width:100
 @media (min-width:761px) and (max-width:1020px){.top nav{gap:13px!important;font-size:.88rem!important}.top .brand span{display:none}.getbtn{padding:9px 14px;font-size:.92rem}}
 @media (min-width:761px) and (max-width:1120px){.top nav{gap:13px!important;font-size:.88rem!important}.top nav>a:first-child,.top .brand span{display:none}.getbtn{padding:9px 14px;font-size:.92rem}html[lang="ru"] .top nav{font-size:.82rem!important;gap:10px!important}}
 .icons2{display:flex;justify-content:center;gap:22px;margin-bottom:26px}.icons2 img{width:min(140px,34vw);height:auto;border-radius:24%;box-shadow:0 18px 40px rgba(0,0,0,.45)}.getbtn.big{display:inline-block;font-size:1.25rem;padding:16px 34px}
+
+/* each game's own page (2026-12-31) */
+.game{text-decoration:none;color:inherit}.top nav a[aria-current="page"]{opacity:1;color:var(--banana)}
+.stats.s2{margin-top:-40px;z-index:4}.stats.s2 .wrap{grid-template-columns:repeat(3,1fr);background:#3a1626;border-color:rgba(255,190,120,.25)}
+.f2s{padding:80px 0 30px;background:linear-gradient(180deg,#2b1220,#1a0c16)}.f2s .wrap{display:grid;gap:26px}
+.f2{position:relative;isolation:isolate;overflow:hidden;border-radius:32px;background:#2b1220 center/cover;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:30px;min-height:520px;padding:0 56px}
+.f2::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(32,10,22,.92) 0,rgba(32,10,22,.7) 45%,rgba(32,10,22,.15))}.f2.flip::before{transform:scaleX(-1)}.f2.flip .f2t{order:2}
+.f2t h2{font-size:clamp(2.2rem,4.6vw,3.7rem);color:var(--banana)}.f2t p{font-size:1.22rem;color:#fff;margin:14px 0 0;max-width:34ch}
+.f2p{align-self:end;justify-self:center;width:min(290px,64vw);margin:44px 0 -70px;padding:10px;border-radius:40px;background:#0e060a;box-shadow:0 40px 70px rgba(0,0,0,.6),0 0 0 2px rgba(255,190,120,.35)}.f2p img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:31px}
+.worlds2{padding:80px 0;background:#1a0c16}.worlds2 h2{font-size:clamp(2.2rem,4.8vw,3.6rem);text-align:center;margin-bottom:36px}
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.wgrid figure{margin:0;border-radius:18px;overflow:hidden}.wgrid img{width:100%;height:auto;aspect-ratio:800/388;object-fit:cover;transition:transform .5s ease}.wgrid figure:hover img{transform:scale(1.05)}
+.gstores.c{justify-content:center;margin-top:24px}
+.other{padding:20px 0 80px}.other .game{flex-direction:row;align-items:stretch}.other .game-pic{flex:0 0 46%;aspect-ratio:auto}.other .game-in{justify-content:center;padding:34px 40px}.other .game-in span,.other .game-in b.gname{display:block}.other .gmore{text-decoration:underline}
+@media (max-width:760px){.f2{grid-template-columns:minmax(0,1fr);padding:34px 24px 0;min-height:0;gap:8px;text-align:center}.f2::before{background:linear-gradient(180deg,rgba(32,10,22,.92),rgba(32,10,22,.35))!important}.f2.flip .f2t{order:0}.f2t p{margin-inline:auto}.f2p{margin-top:24px}.wgrid{grid-template-columns:1fr 1fr;gap:10px}.wgrid figure{border-radius:12px}.other .game{flex-direction:column}.other .game-in{padding:22px}}
+.g2cast{bottom:34px}
+@media (max-width:900px){.g2cast{bottom:26px}}

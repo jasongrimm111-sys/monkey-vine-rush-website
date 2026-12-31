@@ -31,7 +31,7 @@ const sync=()=>{if(now){const v=C.get();now.textContent=v==='yes'?now.dataset.ye
 if(!C.get())bar.hidden=false;sync();
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ck]');if(b){C.set(b.dataset.ck);bar.hidden=true;sync();return;}
 if(e.target.closest&&e.target.closest('#ckOpen')){e.preventDefault();bar.hidden=false;bar.querySelector('[data-ck="yes"]').focus();}});})();</script>`;
-const PAGES = [['home.html', ''], ['support.html', 'support/'], ['privacy.html', 'privacy/'], ['cookies.html', 'cookies/'], ['terms.html', 'terms/']];
+const PAGES = [['home.html', ''], ['vine-rush-2.html', 'vine-rush-2/'], ['vine-rush.html', 'vine-rush/'], ['support.html', 'support/'], ['privacy.html', 'privacy/'], ['cookies.html', 'cookies/'], ['terms.html', 'terms/']];
 const EN_ONLY = new Set(['terms.html']);   // in English only, so other languages link to it in English
 // The game's fonts (Lilita One, Fredoka) only cover Latin letters, so these languages get a matching chunky font of their own
 const SCRIPT_FONTS = {
@@ -81,8 +81,8 @@ for (const lang of Object.keys(LANGS)){
     <a class="brand" href="${base(lang)}"${pageName === 'home' ? ' id="homeLink"' : ''}><img src="/img/logo-120.png" alt="" width="50" height="53"><span>Monkey <b>Vine Rush</b></span></a>
     <nav id="mainNav" aria-label="${t('nav_label')}">
       <a href="${base(lang)}"${pageName === 'home' ? ' class="jsHome" aria-current="page"' : ''}>${t('nav_home')}</a>
-      <a href="${pageName === 'home' ? '' : base(lang)}#vine-rush-2" translate="no">Vine Rush 2</a>
-      <a href="${pageName === 'home' ? '' : base(lang)}#vine-rush" translate="no">Vine Rush</a>
+      <a href="${base(lang)}vine-rush-2/" translate="no"${pageName === 'vine-rush-2' ? ' aria-current="page"' : ''}>Vine Rush 2</a>
+      <a href="${base(lang)}vine-rush/" translate="no"${pageName === 'vine-rush' ? ' aria-current="page"' : ''}>Vine Rush</a>
       <a href="${base(lang)}support/"${pageName === 'support' ? ' aria-current="page"' : ''}>${t('nav_support')}</a>
       <a href="${base(lang)}privacy/"${pageName === 'privacy' ? ' aria-current="page"' : ''}>${t('nav_privacy')}</a>
       {{langMenu}}
@@ -100,7 +100,8 @@ for (const lang of Object.keys(LANGS)){
       <a href="${base(lang)}privacy/"${pageName === 'privacy' ? ' aria-current="page"' : ''}>${t('footer_privacy')}</a>
       <a href="${base(lang)}cookies/"${pageName === 'cookies' ? ' aria-current="page"' : ''}>${t('footer_cookies')}</a>
       <a href="/terms/"${pageName === 'terms' ? ' aria-current="page"' : ''}>${t('footer_terms')}</a>
-      <a href="/2/?more">Monkey Vine Rush 2</a>
+      <a href="${base(lang)}vine-rush-2/">Monkey Vine Rush 2</a>
+      <a href="${base(lang)}vine-rush/">Monkey Vine Rush</a>
       <button type="button" class="cklink" id="ckOpen">${t('ck_settings')}</button>
       <a href="https://apps.apple.com/app/id6825472830">App Store</a>
       <a href="https://play.google.com/store/apps/details?id=com.grimmittgames.vinerush">Google Play</a>

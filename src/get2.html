@@ -49,6 +49,7 @@
   const d = document.documentElement.dataset;
   d.kind = kind; if (inv) d.inv = '1'; d.apple = APPLE_LIVE ? 'live' : 'soon'; d.android = ANDROID_LIVE ? 'live' : 'soon';
   const stay = q.has('more');   // monkeyvinerush.com/2/?more: look at the page on a phone, even once the game is out
+  if (!inv && (stay || (kind !== 'ios' && kind !== 'android'))) { const L = ['es','fr','de','pt','it','nl','pl','sv','ru','zh','zh-TW','ja','ko','tr','id']; let l = ''; for (const x of navigator.languages || [navigator.language || 'en']) { const s = x.toLowerCase(), k = /^zh-(tw|hk|mo|hant)/.test(s) ? 'zh-TW' : s.slice(0, 2); if (k === 'en') break; if (L.includes(k)) { l = k + '/'; break; } } location.replace('/' + l + 'vine-rush-2/' + (src !== 'site' ? '?src=' + src : '')); return; }
   if (kind === 'ios' && !inv && !stay) location.replace(IOS);
   else if (kind === 'android' && !stay) location.replace(PLAY);
 })();
